@@ -16,7 +16,7 @@ import {
 } from 'lucide-react';
 
 export default function App() {
-  const whatsappNumber = "5511999999999"; // Placeholder
+  const whatsappNumber = "5511983404617"; // Placeholder
   const whatsappMessage = encodeURIComponent("Olá! Gostaria de um orçamento gratuito para higienização.");
   const whatsappLink = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
 
@@ -285,7 +285,7 @@ export default function App() {
           <div>
             <h4 className="text-white font-bold mb-4">Contato</h4>
             <ul className="space-y-2 text-sm">
-              <li className="flex items-center gap-2"><MessageCircle className="w-4 h-4" /> WhatsApp: (11) 99999-9999</li>
+              <li className="flex items-center gap-2"><MessageCircle className="w-4 h-4" /> WhatsApp: (11) 98340-4617</li>
               <li className="flex items-center gap-2"><MapPin className="w-4 h-4" /> Atendimento em Domicílio</li>
             </ul>
           </div>
